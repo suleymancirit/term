@@ -233,6 +233,7 @@
     if (scope === 'onek') return allTerms.filter(t => t.type === 'onek');
     if (scope === 'sonek') return allTerms.filter(t => t.type === 'sonek');
     if (scope === 'kisaltma') return allTerms.filter(t => t.type === 'kisaltma');
+    if (scope === 'birim') return allTerms.filter(t => t.type === 'birim');
     if (scope === 'favorites') {
       const favIds = getUserFavorites();
       return allTerms.filter(t => favIds.includes(t.id));
@@ -246,6 +247,7 @@
     const countOnek = allTerms.filter(t => t.type === 'onek').length;
     const countSonek = allTerms.filter(t => t.type === 'sonek').length;
     const countKisaltma = allTerms.filter(t => t.type === 'kisaltma').length;
+    const countBirim = allTerms.filter(t => t.type === 'birim').length;
     const countFav = getUserFavorites().length;
 
     const elBadgeTotal = document.getElementById('badge-total-terms');
@@ -266,6 +268,9 @@
     const elKisaltma = document.getElementById('count-kisaltma');
     if (elKisaltma) elKisaltma.textContent = countKisaltma;
 
+    const elBirim = document.getElementById('count-birim');
+    if (elBirim) elBirim.textContent = countBirim;
+
     const elFav = document.getElementById('count-favorites');
     if (elFav) elFav.textContent = countFav;
 
@@ -279,6 +284,8 @@
     if (elQuizSonek) elQuizSonek.textContent = `Yalnızca Son Ekler (${countSonek} Son Ek)`;
     const elQuizKisaltma = document.getElementById('quiz-scope-kisaltma');
     if (elQuizKisaltma) elQuizKisaltma.textContent = `Yalnızca Kısaltmalar (${countKisaltma} Kısaltma)`;
+    const elQuizBirim = document.getElementById('quiz-scope-birim');
+    if (elQuizBirim) elQuizBirim.textContent = `Yalnızca Ölçüm Birimleri (${countBirim} Birim)`;
 
     const elUserFavLabel = document.getElementById('user-fav-label');
     if (elUserFavLabel) elUserFavLabel.textContent = activeUser;

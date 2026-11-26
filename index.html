@@ -109,7 +109,7 @@
           </button>
           <button class="filter-chip" data-filter="terim">
             <span>Tıbbi Terimler</span>
-            <span class="filter-count" id="count-terim">1088</span>
+            <span class="filter-count" id="count-terim">1075</span>
           </button>
           <button class="filter-chip" data-filter="onek">
             <span>Ön Ekler</span>
@@ -122,6 +122,10 @@
           <button class="filter-chip" data-filter="kisaltma">
             <span>Kısaltmalar</span>
             <span class="filter-count" id="count-kisaltma">55</span>
+          </button>
+          <button class="filter-chip" data-filter="birim">
+            <span>Ölçüm Birimleri</span>
+            <span class="filter-count" id="count-birim">13</span>
           </button>
           <button class="filter-chip filter-chip-fav" data-filter="favorites">
             <span>⭐ Yıldızlılarım</span>
@@ -273,10 +277,11 @@
             <label for="quiz-scope">Sınav Kapsamı:</label>
             <select class="form-select" id="quiz-scope">
               <option value="all" id="quiz-scope-all">Tüm Konular (1272 Terim ve Ek)</option>
-              <option value="terim" id="quiz-scope-terim">Yalnızca Tıbbi Terimler (1088 Terim)</option>
+              <option value="terim" id="quiz-scope-terim">Yalnızca Tıbbi Terimler (1075 Terim)</option>
               <option value="onek" id="quiz-scope-onek">Yalnızca Ön Ekler (71 Ön Ek)</option>
               <option value="sonek" id="quiz-scope-sonek">Yalnızca Son Ekler (58 Son Ek)</option>
               <option value="kisaltma" id="quiz-scope-kisaltma">Yalnızca Kısaltmalar (55 Kısaltma)</option>
+              <option value="birim" id="quiz-scope-birim">Yalnızca Ölçüm Birimleri (13 Birim)</option>
               <option value="favorites">⭐ Yıldızlı Terimlerim</option>
             </select>
           </div>
@@ -438,6 +443,7 @@
             <option value="onek">Ön Ek</option>
             <option value="sonek">Son Ek</option>
             <option value="kisaltma">Kısaltma</option>
+            <option value="birim">Ölçüm Birimi</option>
             <option value="favorites">⭐ Yıldızlılar</option>
           </select>
         </div>
@@ -610,6 +616,7 @@
             <option value="onek">Ön Ekler</option>
             <option value="sonek">Son Ekler</option>
             <option value="kisaltma">Kısaltmalar</option>
+            <option value="birim">Ölçüm Birimleri</option>
             <option value="favorites">⭐ Yıldızlılarım</option>
           </select>
         </div>
