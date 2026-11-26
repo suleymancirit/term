@@ -9835,5 +9835,2498 @@ window.NORMALIZED_TERMS = [
     "term": "Trauma",
     "okunus": "Trauma",
     "meaning": "Yaralanma, incinme, zedelenme, harabiyet"
+  },
+  {
+    "id": "med_2001",
+    "type": "terim",
+    "category": "Solunum Sistemi",
+    "subCategory": "Anatomik Terimler",
+    "term": "Ventilation",
+    "okunus": "Ventilasyon",
+    "meaning": "Havalanma"
+  },
+  {
+    "id": "med_2002",
+    "type": "terim",
+    "category": "Solunum Sistemi",
+    "subCategory": "Anatomik Terimler",
+    "term": "Respiration",
+    "okunus": "Respirasyon",
+    "meaning": "Solunum"
+  },
+  {
+    id: "med_2003",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Expiration",
+    okunus: "Ekspirasyon",
+    meaning: "Soluk verme"
+  },
+  {
+    id: "med_2004",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Inspiration",
+    okunus: "İnspirasyon",
+    meaning: "Soluk alma"
+  },
+  {
+    id: "med_2005",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Vital kapasite",
+    okunus: "Vital kapasite",
+    meaning: "Tam bir inspirasyondan sonra tam bir ekspirasyonla çıkarılan hava miktarı"
+  },
+  {
+    id: "med_2006",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Tidal volüm",
+    okunus: "Tidal volüm",
+    meaning: "Normal bir solunumdan sonra ekspirasyon ile dışarı atılan havanın yoğunluğu"
+  },
+  {
+    id: "med_2007",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Rezidüel volüm",
+    okunus: "Rezidüel volüm",
+    meaning: "Tam bir ekspirasyondan sonra akciğerlerde kalan gazın yoğunluğu"
+  },
+  {
+    id: "med_2008",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Nasus",
+    okunus: "Nazus",
+    meaning: "Burun"
+  },
+  {
+    id: "med_2009",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Apex nasi",
+    okunus: "Apeks nazi",
+    meaning: "Burun ucu"
+  },
+  {
+    id: "med_2010",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Dorsum nasi",
+    okunus: "Dorsum nazi",
+    meaning: "Burun sırtı"
+  },
+  {
+    id: "med_2011",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Radix nasi",
+    okunus: "Radiks nazi",
+    meaning: "Burun sırtının alınla birleştiği kısım"
+  },
+  {
+    id: "med_2012",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Septum nasi",
+    okunus: "Septum nazi",
+    meaning: "Burun boşluğunu dikey olarak ikiye bölen kısım"
+  },
+  {
+    id: "med_2013",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Vestibulum nasi",
+    okunus: "Vestibulum nazi",
+    meaning: "Burun boşluğunun giriş bölümü"
+  },
+  {
+    id: "med_2014",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Cavitas nasi",
+    okunus: "Kavitas nazi",
+    meaning: "Burun boşluğu"
+  },
+  {
+    id: "med_2015",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Concha",
+    okunus: "Konka",
+    meaning: "Burun boşluğunun yan duvarlarında görülen, önden arkaya uzanan kıkırdak dokudan, yaprak şeklindeki üç adet oluşum"
+  },
+  {
+    id: "med_2016",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Pharynx",
+    okunus: "Farinks",
+    meaning: "Yutak; burundan alınan havayı trakeaya ve ağızdan alınan besinleri özofagusa ileten organ"
+  },
+  {
+    id: "med_2017",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Nasopharynx",
+    okunus: "Nazofarinks",
+    meaning: "Farinksin burun boşluğuyla bağlantı yapan kısmı"
+  },
+  {
+    id: "med_2018",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Oropharynx",
+    okunus: "Orofarinks",
+    meaning: "Farinksin ağız boşluğuyla bağlantı yapan kısmı"
+  },
+  {
+    id: "med_2019",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Laryngopharynx",
+    okunus: "Larengofarinks",
+    meaning: "Farinksin gırtlakla (larinks) bağlantı yapan kısmı"
+  },
+  {
+    id: "med_2020",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Epiglottis",
+    okunus: "Epiglottis",
+    meaning: "Gırtlak kapağı; glottisi üstten örten, larinks boşluğunu yutma sırasında kapatan, fibröz kıkırdaktan yapılı ince, yaprak şeklinde kapakçık"
+  },
+  {
+    id: "med_2021",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Glottis",
+    okunus: "Glottis",
+    meaning: "Gırtlaktaki ses telleri ve bunların arasındaki bölgeyi kapsayan organ"
+  },
+  {
+    id: "med_2022",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Larynx",
+    okunus: "Larinks",
+    meaning: "Gırtlak; mekanik uyarılma üzerine aniden kapanarak solunum yolunu koruyan ve hava yoluna yabancı madde girmesini önleyen organ"
+  },
+  {
+    id: "med_2023",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Laryngeal prominence",
+    okunus: "Larengeal prominens",
+    meaning: "Adem elması; larynx üzerindeki kabartı ya da çıkıntı"
+  },
+  {
+    id: "med_2024",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Chorda vocalis / Plica vocalis",
+    okunus: "Korda vokalis / Plika vokalis",
+    meaning: "Ses telleri"
+  },
+  {
+    id: "med_2025",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Tonsilla (Tonsil)",
+    okunus: "Tonsilla (Tonsil)",
+    meaning: "Bademcik"
+  },
+  {
+    id: "med_2026",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Uvula / Staphyle",
+    okunus: "Uvula / Staf ile",
+    meaning: "Küçük dil"
+  },
+  {
+    id: "med_2027",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Choana",
+    okunus: "Koana",
+    meaning: "Arka burun deliği"
+  },
+  {
+    id: "med_2028",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Trachea",
+    okunus: "Trakea",
+    meaning: "Nefes borusu, soluk borusu"
+  },
+  {
+    id: "med_2029",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Cartilago trachea",
+    okunus: "Kartilago trakea",
+    meaning: "Trakeayı yapan, at nalı şeklindeki kıkırdak"
+  },
+  {
+    id: "med_2030",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Pulmo",
+    okunus: "Pulmo",
+    meaning: "Akciğer"
+  },
+  {
+    id: "med_2031",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Bronchus / Bronchi",
+    okunus: "Bronkus / Bronşi",
+    meaning: "Akciğer borusu; nefes borusunun iki kolundan biri"
+  },
+  {
+    id: "med_2032",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Bronchiole",
+    okunus: "Bronşiol",
+    meaning: "Bronşcuk; nefes yollarının akciğer lobülleri içindeki parçası"
+  },
+  {
+    id: "med_2033",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Alveolus",
+    okunus: "Alveol",
+    meaning: "Akciğer hava keseciği; bronşcuktan sonra ve en uçtaki kesecikler"
+  },
+  {
+    id: "med_2034",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Thorax",
+    okunus: "Toraks",
+    meaning: "Göğüs boşluğu"
+  },
+  {
+    id: "med_2035",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Pleura",
+    okunus: "Plevra",
+    meaning: "Göğüs zarı; akciğerlerin dış yüzeyini ve göğüs duvarının iç yüzüne yapışarak örten ince zar"
+  },
+  {
+    id: "med_2036",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Diaphragma",
+    okunus: "Diafragma",
+    meaning: "Göğüs ile karın boşluklarını birbirinden ayıran kas liflerinden zengin kalın zar"
+  },
+  {
+    id: "med_2037",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Mediastinum",
+    okunus: "Mediastinum",
+    meaning: "Yanda akciğerler, arkada omurga ve önde sternum arasında kalan aralık"
+  },
+  {
+    id: "med_2038",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Sinus paranasalis",
+    okunus: "Sinüs paranazalis",
+    meaning: "Kafatasında burun boşlukları etrafındaki kemiklerin içerisinde bulunan ve burun boşluklarına açılan kemik boşlukları"
+  },
+  {
+    id: "med_2039",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Sinus maxillaris",
+    okunus: "Sinüs maksillaris",
+    meaning: "Üst çene (maksilla) kemiği içindeki paranazal sinüs"
+  },
+  {
+    id: "med_2040",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Sinus frontalis",
+    okunus: "Sinüs frontalis",
+    meaning: "Alın (frontal) kemiği içindeki paranazal sinüs"
+  },
+  {
+    id: "med_2041",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Sinus ethmoidalis",
+    okunus: "Sinüs etmoidalis",
+    meaning: "Etmoid kemik içindeki paranazal sinüsler"
+  },
+  {
+    id: "med_2042",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Anatomik Terimler",
+    term: "Sinus sphenoidalis",
+    okunus: "Sinüs sfenoidalis",
+    meaning: "Sfenoid kemik içindeki paranazal sinüs"
+  },
+  {
+    id: "med_2043",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Atresia of choanae / choana",
+    okunus: "Atrezi of koanae / koana",
+    meaning: "Burun deliğinin arkasının doğuştan kapalı oluşu"
+  },
+  {
+    id: "med_2044",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Coryza",
+    okunus: "Koriza",
+    meaning: "Akut burun nezlesi; burun mukozasının iltihaplanması sonucu salgı artışı ile belirgin akut nezle hali"
+  },
+  {
+    id: "med_2045",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Rhinitis",
+    okunus: "Rinit",
+    meaning: "Burun içi mukozasının iltihabı"
+  },
+  {
+    id: "med_2046",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Sinusitis",
+    okunus: "Sinüzit",
+    meaning: "Sinüs veya sinüslerin iltihaplanması"
+  },
+  {
+    id: "med_2047",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Pansinusitis",
+    okunus: "Pansinüzit",
+    meaning: "Bütün sinüslerin iltihabı"
+  },
+  {
+    id: "med_2048",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Septum deviation",
+    okunus: "Septum deviasyonu",
+    meaning: "Burun bölmesinin sağa ya da sola doğru eğik olması"
+  },
+  {
+    id: "med_2049",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Laryngitis",
+    okunus: "Larenjit",
+    meaning: "Larenksin iltihabı"
+  },
+  {
+    id: "med_2050",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Laryngeal stridor",
+    okunus: "Larengeal stridor",
+    meaning: "Larenksteki kasılma dolayısıyla solunumun sesli olması"
+  },
+  {
+    id: "med_2051",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Laryngotracheobronchitis",
+    okunus: "Larengotrakeobronşit",
+    meaning: "Larinksin, trakeanın ve bronşların iltihaplı durumu"
+  },
+  {
+    id: "med_2052",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Pharyngitis",
+    okunus: "Farenjit",
+    meaning: "Yutak iltihabı"
+  },
+  {
+    id: "med_2053",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Nasopharyngitis",
+    okunus: "Nazofarenjit",
+    meaning: "Nazofarenks iltihabı"
+  },
+  {
+    id: "med_2054",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Asphyxia",
+    okunus: "Asfiksi",
+    meaning: "Solunum durması; oksijen yetersizliği nedeniyle boğulma"
+  },
+  {
+    id: "med_2055",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Asthma",
+    okunus: "Astım",
+    meaning: "Solunum yollarının süregelen bir iltihap sonucu aşırı derecede duyarlı olmasına ve bazı etkenlerle zaman zaman daralmasına neden olan, nöbetler şeklinde ortaya çıkan ve nefes vermede güçlükle seyreden solunum yolu hastalığı"
+  },
+  {
+    id: "med_2056",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Aplasia of bronchus",
+    okunus: "Aplazi of bronkus",
+    meaning: "Bronşun gelişmemesi veya kusurlu gelişmesi"
+  },
+  {
+    id: "med_2057",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Aplasia of lung",
+    okunus: "Aplazi of lang",
+    meaning: "Akciğerin gelişmemesi veya kusurlu gelişmesi"
+  },
+  {
+    id: "med_2058",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Atelectasis",
+    okunus: "Atelektazi",
+    meaning: "Akciğerin bazı bölümlerinin veya akciğerlerden birinin tamamının büzüşerek fonksiyonunu kaybetmesi"
+  },
+  {
+    id: "med_2059",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Pulmonary collapse",
+    okunus: "Pulmoner kollaps",
+    meaning: "Akciğer kollapsı; akciğerin ya da bir kısmının havasız kalması ile birlikte büzüşmesi"
+  },
+  {
+    id: "med_2060",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Pleuritis / Pleurisy",
+    okunus: "Plörit / Plörisi",
+    meaning: "Akciğer zarı iltihabı"
+  },
+  {
+    id: "med_2061",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Pneumonia",
+    okunus: "Pnömoni",
+    meaning: "Akciğer iltihabı"
+  },
+  {
+    id: "med_2062",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Anthracosis",
+    okunus: "Antrakozis",
+    meaning: "Kömür tozunun uzun süre solunum yoluyla alınması nedeniyle akciğerlerde oluşan hastalık"
+  },
+  {
+    id: "med_2063",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Asbestosis",
+    okunus: "Asbestozis",
+    meaning: "Asbest tozunun uzun süre solunum yoluyla alınması nedeniyle akciğerlerde meydana gelen hastalık"
+  },
+  {
+    id: "med_2064",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Pneumoconiosis",
+    okunus: "Pnömokonyoz",
+    meaning: "Belirli tozların sürekli olarak solunmasıyla oluşan akciğer hastalığı"
+  },
+  {
+    id: "med_2065",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Pulmonary embolism",
+    okunus: "Pulmoner embolizm",
+    meaning: "Bir pıhtı veya yabancı maddenin pulmoner arterin bir dalını tıkaması ve dolaşımın engellenmesi"
+  },
+  {
+    id: "med_2066",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Pulmonary oedema",
+    okunus: "Pulmoner ödem",
+    meaning: "Akciğer ödemi; akciğer dokularında ve alveollerde anormal, yaygın sıvı birikimi"
+  },
+  {
+    id: "med_2067",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Pulmonary hypertension",
+    okunus: "Pulmoner hipertansiyon",
+    meaning: "Pulmoner arterde kan basıncının yüksek oluşu"
+  },
+  {
+    id: "med_2068",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Pulmonary thrombosis",
+    okunus: "Pulmoner tromboz",
+    meaning: "Herhangi bir pulmoner kan damarında pıhtı meydana gelmesi ve dolaşımın engellenmesi"
+  },
+  {
+    id: "med_2069",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Pulmonary infarction",
+    okunus: "Pulmoner infarktüs",
+    meaning: "Çok defa embolizm sebebiyle akciğerin bir kısım dokusuna kan gitmemesi"
+  },
+  {
+    id: "med_2070",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Embolizm",
+    okunus: "Embolizm",
+    meaning: "Bir arterin emboli (kan dolaşımında taşınan bir madde parçası) ile tıkanması durumu"
+  },
+  {
+    id: "med_2071",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Pulmonary tuberculosis",
+    okunus: "Pulmoner tüberküloz",
+    meaning: "Akciğer tüberkülozu, akciğer veremi"
+  },
+  {
+    id: "med_2072",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Bronchopneumonia",
+    okunus: "Bronkopnömoni",
+    meaning: "Akciğer dokusunun bronşiyolleri de içine alan iltihabı"
+  },
+  {
+    id: "med_2073",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Bronchiectasis",
+    okunus: "Bronşektazi",
+    meaning: "Bronşların doğuştan ya da sonradan geri dönüşümsüz biçimde genişlemesi"
+  },
+  {
+    id: "med_2074",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Bronchitis",
+    okunus: "Bronşit",
+    meaning: "Bronş ve bronşçukların iltihaplanması"
+  },
+  {
+    id: "med_2075",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Bronchorrhagia",
+    okunus: "Bronkoraji",
+    meaning: "Bronşlardan gelen kanama"
+  },
+  {
+    id: "med_2076",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Tonsillitis",
+    okunus: "Tonsillit",
+    meaning: "Bademcik iltihabı"
+  },
+  {
+    id: "med_2077",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Empyema",
+    okunus: "Ampiyem",
+    meaning: "Plevra boşluğunda iltihap toplanması"
+  },
+  {
+    id: "med_2078",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Hemothorax",
+    okunus: "Hemotoraks",
+    meaning: "Göğüs (plevra) boşluğuna kan toplanması"
+  },
+  {
+    id: "med_2079",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Hydropneumothorax",
+    okunus: "Hidropnömotoraks",
+    meaning: "Göğüs boşluğuna hava ve sıvı dolması"
+  },
+  {
+    id: "med_2080",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Pneumothorax",
+    okunus: "Pnömotoraks",
+    meaning: "Göğüs boşluğunda hava veya gaz toplanması"
+  },
+  {
+    id: "med_2081",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Pyopneumothorax",
+    okunus: "Piyopnömotoraks",
+    meaning: "Göğüs boşluğuna irin ve hava toplanması"
+  },
+  {
+    id: "med_2082",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Tanısal Terimler",
+    term: "Thoracalgia",
+    okunus: "Torakalji",
+    meaning: "Göğüs ağrısı"
+  },
+  {
+    id: "med_2083",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Ameliyatlara İlişkin Terimler",
+    term: "Cricotracheotomy",
+    okunus: "Krikotrakeotomi",
+    meaning: "Krikoid kıkırdak aracılığıyla trakeaya kesit yapma; krikoid kıkırdak üzerinden gerçekleştirilen trakeotomi (acil durumlarda uygulanır)"
+  },
+  {
+    id: "med_2084",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Ameliyatlara İlişkin Terimler",
+    term: "Tracheotomy / Tracheostomy",
+    okunus: "Trakeotomi / Trakeostomi",
+    meaning: "Trakeadan vücut dışına ağız açılması"
+  },
+  {
+    id: "med_2085",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Ameliyatlara İlişkin Terimler",
+    term: "Endotracheal intubation",
+    okunus: "Endotrakeal entübasyon",
+    meaning: "Trakea ve bronşlara bir tüp yerleştirerek hava yolunun açılması"
+  },
+  {
+    id: "med_2086",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Ameliyatlara İlişkin Terimler",
+    term: "Ethmoidectomy",
+    okunus: "Etmoidktomi",
+    meaning: "Etmoid hücrelerin veya etmoid kemiğinin bir kısmının ameliyatla alınması işlemi"
+  },
+  {
+    id: "med_2087",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Ameliyatlara İlişkin Terimler",
+    term: "Caldwell-Luc Operation",
+    okunus: "Kaldvel-Luk Operasyonu",
+    meaning: "Maksiller sinüsün cerrahi olarak açılıp temizlenmesi"
+  },
+  {
+    id: "med_2088",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Ameliyatlara İlişkin Terimler",
+    term: "Dilatation of the larynx",
+    okunus: "Dilatasyon of de larinks",
+    meaning: "Larenksin aletle genişletilmesi"
+  },
+  {
+    id: "med_2089",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Ameliyatlara İlişkin Terimler",
+    term: "Laryngectomy",
+    okunus: "Larenjektomi",
+    meaning: "Larenksin ameliyatla kesilip alınması"
+  },
+  {
+    id: "med_2090",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Ameliyatlara İlişkin Terimler",
+    term: "Laryngostomy",
+    okunus: "Larenjostomi",
+    meaning: "Larenksten vücut dışına ağız açılması işlemi"
+  },
+  {
+    id: "med_2091",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Ameliyatlara İlişkin Terimler",
+    term: "Bronchoplasty",
+    okunus: "Bronkoplasti",
+    meaning: "Bronştaki bir fistülün ameliyatla kapatılması"
+  },
+  {
+    id: "med_2092",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Ameliyatlara İlişkin Terimler",
+    term: "Bronchotomy",
+    okunus: "Bronkotomi",
+    meaning: "Bir bronşun ameliyatla çıkarılması"
+  },
+  {
+    id: "med_2093",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Ameliyatlara İlişkin Terimler",
+    term: "Decortication of lung",
+    okunus: "Dekortikasyon of lang",
+    meaning: "Akciğerlere rahat hava dolmasını sağlamak amacı ile visseral plevranın çıkarıldığı cerrahi işlem"
+  },
+  {
+    id: "med_2094",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Ameliyatlara İlişkin Terimler",
+    term: "Mediastinotomy",
+    okunus: "Mediastinotomi",
+    meaning: "Mediastinumun açılması işlemi"
+  },
+  {
+    id: "med_2095",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Ameliyatlara İlişkin Terimler",
+    term: "Pleurectomy",
+    okunus: "Plörektomi",
+    meaning: "Plevranın kısmen veya tamamen ameliyatla kesilip alınması"
+  },
+  {
+    id: "med_2096",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Ameliyatlara İlişkin Terimler",
+    term: "Pneumonectomy",
+    okunus: "Pnömonektomi",
+    meaning: "Akciğer dokusunun bir parçasını çıkarma ameliyatı"
+  },
+  {
+    id: "med_2097",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Ameliyatlara İlişkin Terimler",
+    term: "Thoracotomy",
+    okunus: "Torakotomi",
+    meaning: "Göğüs kafesinin cerrahi girişimle açılması"
+  },
+  {
+    id: "med_2098",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Ameliyatlara İlişkin Terimler",
+    term: "Tracheoplasty",
+    okunus: "Trakeoplasti",
+    meaning: "Trakeanın plastik ameliyatı"
+  },
+  {
+    id: "med_2099",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Ameliyatlara İlişkin Terimler",
+    term: "Thoracentesis",
+    okunus: "Torasentez",
+    meaning: "Bir enjektör yardımı ile göğüs duvarından plevra boşluğuna girilerek bu alanda biriken sıvının alınması işlemi"
+  },
+  {
+    id: "med_2100",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Anosmia",
+    okunus: "Anaozmi",
+    meaning: "Koku alma hissinin kaybolması"
+  },
+  {
+    id: "med_2101",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Aphonia",
+    okunus: "Afoni",
+    meaning: "Ses kaybı"
+  },
+  {
+    id: "med_2102",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Dysphonia",
+    okunus: "Disfoni",
+    meaning: "Ses kısıklığı nedeniyle konuşmada güçlük çekme"
+  },
+  {
+    id: "med_2103",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Epistaxis",
+    okunus: "Epistaksis",
+    meaning: "Burun kanaması"
+  },
+  {
+    id: "med_2104",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Rhinorrhea",
+    okunus: "Rinore",
+    meaning: "Burundan gelen berrak veya pürülan (irinli) akıntı"
+  },
+  {
+    id: "med_2105",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Expectoration",
+    okunus: "Ekspektorasyon",
+    meaning: "Akciğer ve trakeadaki maddelerin öksürükle balgam olarak dışarı çıkarılması"
+  },
+  {
+    id: "med_2106",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Hemoptysis",
+    okunus: "Hemoptizi",
+    meaning: "Öksürükle kan gelmesi, kan tükürülmesi"
+  },
+  {
+    id: "med_2107",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Hiccough / Hiccup / Singultus",
+    okunus: "Hikap / Singultus",
+    meaning: "Hıçkırık"
+  },
+  {
+    id: "med_2108",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Bradypnea",
+    okunus: "Bradipne",
+    meaning: "Solunumun normalden az sayıda oluşu"
+  },
+  {
+    id: "med_2109",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Eupnea",
+    okunus: "Öpne",
+    meaning: "Solunumun normal olması"
+  },
+  {
+    id: "med_2110",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Apnea / Apnoea",
+    okunus: "Apne",
+    meaning: "Solunumun geçici olarak durması"
+  },
+  {
+    id: "med_2111",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Dyspnea / Dyspnoea",
+    okunus: "Dispne",
+    meaning: "Nefes darlığı, solunum güçlüğü"
+  },
+  {
+    id: "med_2112",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Asidoz",
+    okunus: "Asidoz",
+    meaning: "Akciğer (pulmo) ve böbreklerin (nephros/nefros) vücutta biriken asitleri dışarı atamaması sonucu ortaya çıkan hastalık"
+  },
+  {
+    id: "med_2113",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Alkaloz",
+    okunus: "Alkaloz",
+    meaning: "Sindirim bozukluğu, travma, postoperatif dönemde ve akciğerlerin suni havalandırması ile gelişebilen durum"
+  },
+  {
+    id: "med_2114",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Tachypnea",
+    okunus: "Takipne",
+    meaning: "Hızlı solunum; solunum sayısının normalin çok üstüne çıkması"
+  },
+  {
+    id: "med_2115",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Orthopnea / Orthopnoea",
+    okunus: "Ortopne",
+    meaning: "Ayakta veya dik oturuş halinde rahat nefes alma; dik duruş dışındaki herhangi bir pozisyonda nefes alırken güçlük çekme"
+  },
+  {
+    id: "med_2116",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Platypnea",
+    okunus: "Platipne",
+    meaning: "Otururken veya ayağa kalkınca nefes darlığı hissetme; sırtüstü yatınca solunumun rahatlaması"
+  },
+  {
+    id: "med_2117",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Hyperpnea",
+    okunus: "Hiperpne",
+    meaning: "Dakikadaki solunum sayısı ve derinliğinin artması ile belirgin solunum"
+  },
+  {
+    id: "med_2118",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Hypopnea",
+    okunus: "Hipopne",
+    meaning: "Dakikadaki solunum sayısı ve derinliğinin azalması ile belirgin solunum, yüzeysel solunum"
+  },
+  {
+    id: "med_2119",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Hyperventilation",
+    okunus: "Hiperventilasyon",
+    meaning: "Akciğerlerde hava değişiminin hızlanması"
+  },
+  {
+    id: "med_2120",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Hypoventilation",
+    okunus: "Hipoventilasyon",
+    meaning: "Akciğerlerde hava değişiminin yetersiz oluşu"
+  },
+  {
+    id: "med_2121",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Paroxysmal",
+    okunus: "Paroksismal",
+    meaning: "Aniden belirlenen şiddetli fakat geçici nöbetlerle kendini gösteren"
+  },
+  {
+    id: "med_2122",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Nocturnal",
+    okunus: "Noktürnal",
+    meaning: "Gece olan"
+  },
+  {
+    id: "med_2123",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Paroxysmal nocturnal dyspnea",
+    okunus: "Paroksismal noktürnal dispne",
+    meaning: "Gece nöbetler halinde gelen nefes darlığı"
+  },
+  {
+    id: "med_2124",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Ataxic respiration",
+    okunus: "Ataksik respirasyon",
+    meaning: "Solunum hareketlerinin bazen yavaş, bazen hızlı, bazen derin, bazen sığ olması; düzensiz aralıkları izleyen geçici solunum durması veya bazen az bazen çok uzamış derin solumaların görüldüğü patolojik solunum şekli"
+  },
+  {
+    id: "med_2125",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Biot's respiration",
+    okunus: "Biot respirasyon",
+    meaning: "Düzensiz bir solunum tipi; değişik tip solunumlar görülür, solunum durabilir ve hasta durmadan sonra derin bir hava alır (hiperpne-apne-hiperpne şeklinde)"
+  },
+  {
+    id: "med_2126",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Cheyne-Stokes respiration",
+    okunus: "Şeyn-Stoks respirasyon",
+    meaning: "Periyodik solunum; solunumun geçici durmasının ardından derinlik ve hızın giderek artması, sonra azalması ve tekrar geçici durmasıyla seyreden döngü"
+  },
+  {
+    id: "med_2127",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Kussmaul respiration",
+    okunus: "Kussmaul respirasyon",
+    meaning: "Hava açlığı nedeniyle derin soluk alıp verme ile belirgin solunum şekli"
+  },
+  {
+    id: "med_2128",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Stridor",
+    okunus: "Stridor",
+    meaning: "Gürültülü solunum; gırtlaktaki darlıktan dolayı nefes alışın ıslık çalar gibi sesli olması"
+  },
+  {
+    id: "med_2129",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Pectus excavatum",
+    okunus: "Pektus ekskavatum",
+    meaning: "Kunduracı göğsü; göğüs kafesinin içeriye doğru çöküklük göstermesi ile belirgin çukur göğüs şekli"
+  },
+  {
+    id: "med_2130",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Pectus carinatum",
+    okunus: "Pektus karinatum",
+    meaning: "Göğüs kafesinin öne doğru çıkıntı yapması ile belirgin göğüs şekli; tavuk veya güvercin göğsü"
+  },
+  {
+    id: "med_2131",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Hypoxemia",
+    okunus: "Hipoksemi",
+    meaning: "Kanda oksijenin azalması"
+  },
+  {
+    id: "med_2132",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Semptomlara İlişkin Terimler",
+    term: "Hypercapnia",
+    okunus: "Hiperkapni",
+    meaning: "Kanda karbondioksit artması"
+  },
+  {
+    id: "med_2133",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Özel Tanı Yöntemleri",
+    term: "Akciğer Sintigrafisi",
+    okunus: "Akciğer Sintigrafisi",
+    meaning: "İnhalasyon ya da intravenöz yolla radyoizotop madde verilerek akciğer tarafından tutulumunun kaydedilmesi"
+  },
+  {
+    id: "med_2134",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Özel Tanı Yöntemleri",
+    term: "Bronchoscope",
+    okunus: "Bronkoskop",
+    meaning: "Trakea ve bronşların içini muayene için ya da solunum yollarına kaçan yabancı bir cismi çıkarmak amacıyla kullanılan alet"
+  },
+  {
+    id: "med_2135",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Özel Tanı Yöntemleri",
+    term: "Bronchoscopy",
+    okunus: "Bronkoskopi",
+    meaning: "Bronkoskop ile solunum yollarının içini tanı amacıyla inceleme tekniği"
+  },
+  {
+    id: "med_2136",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Özel Tanı Yöntemleri",
+    term: "Laryngoscopy",
+    okunus: "Laringoskopi",
+    meaning: "Larinksin laringoskop ile incelenmesi"
+  },
+  {
+    id: "med_2137",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Özel Tanı Yöntemleri",
+    term: "Tracheoscope",
+    okunus: "Trakeoskop",
+    meaning: "Soluk borusunun (trachea) içini muayene etmek için kullanılan alet"
+  },
+  {
+    id: "med_2138",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Özel Tanı Yöntemleri",
+    term: "Tracheoscopy",
+    okunus: "Trakeoskopi",
+    meaning: "Soluk borusunun içinin trakeoskop aracılığı ile gözle muayenesi"
+  },
+  {
+    id: "med_2139",
+    type: "terim",
+    category: "Solunum Sistemi",
+    subCategory: "Özel Tanı Yöntemleri",
+    term: "Thoracentesis",
+    okunus: "Torasentez",
+    meaning: "Tanı ya da tedavi amacıyla göğüs duvarından özel iğne ile plevra boşluğuna girilerek sıvı çekme"
+  },
+  {
+    id: "med_2140",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Cardiovascular System",
+    okunus: "Kardiyovasküler Sistem",
+    meaning: "Kanı organizmada dolaştırmakla görevli kalp ve kan damarlarından oluşan sistem"
+  },
+  {
+    id: "med_2141",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Lymphatic circulation",
+    okunus: "Lenfatik sirkülasyon",
+    meaning: "Organizmada hücreler arası sıvıyı kan dolaşımına katan sistem"
+  },
+  {
+    id: "med_2142",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Cardia",
+    okunus: "Kardia",
+    meaning: "Kalp"
+  },
+  {
+    id: "med_2143",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Angio / Angi",
+    okunus: "Anjiyo / Anji",
+    meaning: "Damar"
+  },
+  {
+    id: "med_2144",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Arteria",
+    okunus: "Arteria",
+    meaning: "Atardamar"
+  },
+  {
+    id: "med_2145",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Arteriola",
+    okunus: "Arteriola",
+    meaning: "Küçük arter"
+  },
+  {
+    id: "med_2146",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Vena",
+    okunus: "Vena",
+    meaning: "Toplardamar; venöz kan taşıyan damar"
+  },
+  {
+    id: "med_2147",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Phlebos",
+    okunus: "Flebos",
+    meaning: "Toplardamar"
+  },
+  {
+    id: "med_2148",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Venula",
+    okunus: "Venula",
+    meaning: "Küçük çaplı toplardamar"
+  },
+  {
+    id: "med_2149",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Tunica Intima",
+    okunus: "Tunika İntima",
+    meaning: "Damarın boşluk tarafında olan ilk katmanı"
+  },
+  {
+    id: "med_2150",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Tunica Media",
+    okunus: "Tunika Medya",
+    meaning: "Damarın orta katmanı"
+  },
+  {
+    id: "med_2151",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Tunica Externa",
+    okunus: "Tunika Eksterna",
+    meaning: "Damarın dış katmanı"
+  },
+  {
+    id: "med_2152",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Capillare",
+    okunus: "Kapillare",
+    meaning: "Kılcal damar"
+  },
+  {
+    id: "med_2153",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Cor",
+    okunus: "Kor",
+    meaning: "Kalp"
+  },
+  {
+    id: "med_2154",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Mediastinum",
+    okunus: "Mediastinum",
+    meaning: "Kalbin içinde bulunduğu boşluk"
+  },
+  {
+    id: "med_2155",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Pericardium",
+    okunus: "Perikardiyum",
+    meaning: "Kalbi çevreleyen zar"
+  },
+  {
+    id: "med_2156",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Myocardium",
+    okunus: "Miyokardiyum",
+    meaning: "Kalbin orta katmanı, kalp kası"
+  },
+  {
+    id: "med_2157",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Endocardium",
+    okunus: "Endokardiyum",
+    meaning: "Kalbin en iç katmanı"
+  },
+  {
+    id: "med_2158",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Atrium",
+    okunus: "Atriyum",
+    meaning: "Kulakçık; kalbin üst bölümünde bulunan iki kalp boşluğundan her biri"
+  },
+  {
+    id: "med_2159",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Ventriculus",
+    okunus: "Ventrikülüs",
+    meaning: "Karıncık; kalbin alt bölümünde bulunan iki boşluğa verilen isim"
+  },
+  {
+    id: "med_2160",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Interventriculare Septum",
+    okunus: "İnterventriküler Septum",
+    meaning: "Kalbin karıncıklar arası bölmesi"
+  },
+  {
+    id: "med_2161",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Valva",
+    okunus: "Valva",
+    meaning: "Kapak"
+  },
+  {
+    id: "med_2162",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Cuspid",
+    okunus: "Küspid",
+    meaning: "Atriyoventriküler deliklerdeki kapakçıkların her biri"
+  },
+  {
+    id: "med_2163",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Valva Bicuspidalis",
+    okunus: "Valva Biküspidalis",
+    meaning: "Biküspid kapak; kalpteki ikiz kapak"
+  },
+  {
+    id: "med_2164",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Funiculus Umbilicalis",
+    okunus: "Funikulus Umbilikalis",
+    meaning: "Göbek bağı"
+  },
+  {
+    id: "med_2165",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Ductus Venosus Doppler",
+    okunus: "Duktus Venozus Doppler",
+    meaning: "Fetüse giden kan akımı"
+  },
+  {
+    id: "med_2166",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Systole",
+    okunus: "Sistol",
+    meaning: "Kalbin kanı pompaladığı periyot, kasılma"
+  },
+  {
+    id: "med_2167",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Diastole",
+    okunus: "Diastol",
+    meaning: "Kanın kalbe dolduğu periyot, gevşeme"
+  },
+  {
+    id: "med_2168",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Atrium Dexter",
+    okunus: "Atriyum Dekster",
+    meaning: "Sağ kulakçık"
+  },
+  {
+    id: "med_2169",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Atrium Sinister",
+    okunus: "Atriyum Sinister",
+    meaning: "Sol kulakçık"
+  },
+  {
+    id: "med_2170",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Ventriculus Dexter",
+    okunus: "Ventrikülüs Dekster",
+    meaning: "Sağ karıncık"
+  },
+  {
+    id: "med_2171",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Ventriculus Sinister",
+    okunus: "Ventrikülüs Sinister",
+    meaning: "Sol karıncık"
+  },
+  {
+    id: "med_2172",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Cardiac Output",
+    okunus: "Kardiyak Output",
+    meaning: "Her bir ventrikülün bir dakikada pompaladığı kan miktarı"
+  },
+  {
+    id: "med_2173",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Homeostasi",
+    okunus: "Homeostazi",
+    meaning: "İç denge; hücre dışı gerçekleşen olaylar karşısında hücrenin kendi metabolizmasını koruma eylemi"
+  },
+  {
+    id: "med_2174",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Intravascular",
+    okunus: "İntravasküler",
+    meaning: "Damariçi"
+  },
+  {
+    id: "med_2175",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Aorta",
+    okunus: "Aorta",
+    meaning: "Kalbin sol karıncığından çıkan temiz kırmızı kanı vücudun her yanına dağıtan büyük atardamar"
+  },
+  {
+    id: "med_2176",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Sinister Pulmonary Arteria",
+    okunus: "Sinister Pulmoner Arteria",
+    meaning: "Sol akciğer atardamarı"
+  },
+  {
+    id: "med_2177",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Sinister Pulmonary Vena",
+    okunus: "Sinister Pulmoner Vena",
+    meaning: "Sol akciğer toplardamarı"
+  },
+  {
+    id: "med_2178",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Apex Cordis",
+    okunus: "Apeks Kordis",
+    meaning: "Kalbin tepesi"
+  },
+  {
+    id: "med_2179",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Basis Cordis",
+    okunus: "Bazis Kordis",
+    meaning: "Kalbin tabanı"
+  },
+  {
+    id: "med_2180",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Vena Cava Superior",
+    okunus: "Vena Kava Süperior",
+    meaning: "Üst ana toplardamar"
+  },
+  {
+    id: "med_2181",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Vena Cava Inferior",
+    okunus: "Vena Kava İnferior",
+    meaning: "Alt ana toplardamar"
+  },
+  {
+    id: "med_2182",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Atrium Systole",
+    okunus: "Atriyum Sistolü",
+    meaning: "Her iki atriyumun da kasıldığı ve kanın ventriküllere itildiği devre"
+  },
+  {
+    id: "med_2183",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Ventriculus Systole",
+    okunus: "Ventrikülüs Sistolü",
+    meaning: "Her iki ventrikülün de kasıldığı ve kanın pulmoner arterler ile aortaya atıldığı devre"
+  },
+  {
+    id: "med_2184",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Atrium Diastole",
+    okunus: "Atriyum Diastolü",
+    meaning: "Ventriküllerin kasılı durumda olduğu, atriumların büyük venlerden gelen kan ile dolmaya başladığı devre"
+  },
+  {
+    id: "med_2185",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Ventriculus Diastole",
+    okunus: "Ventrikülüs Diastolü",
+    meaning: "Atriumların sistolü ile ventriküllerin kan ile dolmaya başladığı evre"
+  },
+  {
+    id: "med_2186",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Arteriovenöz Fistül",
+    okunus: "Arteriovenöz Fistül",
+    meaning: "Atardamarla toplardamarı birleştiren küçük kanal"
+  },
+  {
+    id: "med_2187",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Pacemaker",
+    okunus: "Peysmeykır",
+    meaning: "Kalbin kendi kendisine uyarı doğurabilen ve bunu tüm kalp hücrelerine yayan özel iletim sistemi"
+  },
+  {
+    id: "med_2188",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Valva Tricuspidalis",
+    okunus: "Valva Triküspidalis",
+    meaning: "Triküspidal kapak; kalpteki üçüz kapak (sağ kulakçık ve sağ karıncık arasında bulunur)"
+  },
+  {
+    id: "med_2189",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Valva Trunci Pulmonaris",
+    okunus: "Valva Trunki Pulmonaris",
+    meaning: "Sağ karıncık ile pulmoner arter (akciğer arteri) arasında bulunan kapak"
+  },
+  {
+    id: "med_2190",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Valva Mitrale",
+    okunus: "Valva Mitrale",
+    meaning: "Sol karıncık ve sol kulakçık arasında bulunan kapak"
+  },
+  {
+    id: "med_2191",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Valva Aorta",
+    okunus: "Valva Aorta",
+    meaning: "Ostiyum aortada bulunan kapakların her biri; sol karıncık ile aort arasındaki kapak"
+  },
+  {
+    id: "med_2192",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Circulation",
+    okunus: "Sirkülasyon",
+    meaning: "Dolaşım; sindirilmiş besin maddelerinin ve oksijenin hücrelere ulaştırılmasını ve atık maddelerin hücrelerden uzaklaştırılmasını sağlayan sistem"
+  },
+  {
+    id: "med_2193",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Pulmonary Circulation",
+    okunus: "Pulmoner Sirkülasyon",
+    meaning: "Küçük dolaşım; kalp ile akciğer arasında gerçekleşen dolaşım"
+  },
+  {
+    id: "med_2194",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Genel & Anatomik Terimler",
+    term: "Systemic Circulation",
+    okunus: "Sistemik Sirkülasyon",
+    meaning: "Büyük dolaşım; kalp ile vücut dokuları arasında gerçekleşen sistemik kan dolaşımı"
+  },
+  {
+    id: "med_2195",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Semptom Terimleri",
+    term: "Puls",
+    okunus: "Puls",
+    meaning: "Nabız"
+  },
+  {
+    id: "med_2196",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Semptom Terimleri",
+    term: "Arrhythmia",
+    okunus: "Aritmi",
+    meaning: "Kalbin atım ritminin bozulması, kalp ritim bozukluğu"
+  },
+  {
+    id: "med_2197",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Semptom Terimleri",
+    term: "Bradycardia",
+    okunus: "Bradikardi",
+    meaning: "Kalp atım hızının azalması"
+  },
+  {
+    id: "med_2198",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Semptom Terimleri",
+    term: "Tachycardia",
+    okunus: "Taşikardi",
+    meaning: "Kalp atım hızının artması"
+  },
+  {
+    id: "med_2199",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Semptom Terimleri",
+    term: "Palpitation",
+    okunus: "Palpitasyon",
+    meaning: "Çarpıntı; kalp atımlarının hızlı ve kuvvetli oluşu"
+  },
+  {
+    id: "med_2200",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Semptom Terimleri",
+    term: "Ischemia",
+    okunus: "İskemi",
+    meaning: "Herhangi bir organa yeterince kanın gitmemesi"
+  },
+  {
+    id: "med_2201",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Semptom Terimleri",
+    term: "Vasoconstriction",
+    okunus: "Vazokonstriksiyon",
+    meaning: "Kan damarlarının daralması"
+  },
+  {
+    id: "med_2202",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Semptom Terimleri",
+    term: "Vasodilatation",
+    okunus: "Vazodilatasyon",
+    meaning: "Kan damarlarının genişlemesi"
+  },
+  {
+    id: "med_2203",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Semptom Terimleri",
+    term: "Cardiac Edema",
+    okunus: "Kardiyak Ödem",
+    meaning: "Konjestif kalp yetmezliğinde su ve sodyum retansiyonu"
+  },
+  {
+    id: "med_2204",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Semptom Terimleri",
+    term: "Cardiac Syncope",
+    okunus: "Kardiyak Senkop",
+    meaning: "Ventriküler asistol sebebiyle serebral anemiye bağlı bilinç kaybı"
+  },
+  {
+    id: "med_2205",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Semptom Terimleri",
+    term: "Cerebral anemia",
+    okunus: "Serebral anemi",
+    meaning: "Beyne yetersiz kan gitmesine bağlı beynin kansız kalması"
+  },
+  {
+    id: "med_2206",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Semptom Terimleri",
+    term: "Extrasystole",
+    okunus: "Ekstrasistol",
+    meaning: "Kalbin normal atım düzenini sağlayan sistem dışından kaynaklanan anormal atım vuruşu"
+  },
+  {
+    id: "med_2207",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Semptom Terimleri",
+    term: "Salvo Extrasystole",
+    okunus: "Salvo Ekstrasistol",
+    meaning: "Kalpte anormal atım vuruşlarının art arda ortaya çıkması"
+  },
+  {
+    id: "med_2208",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Semptom Terimleri",
+    term: "Sinus Arrest",
+    okunus: "Sinüs Arrest",
+    meaning: "Kalbin normal atım düzeninin duraklaması"
+  },
+  {
+    id: "med_2209",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Semptom Terimleri",
+    term: "Pulsus Anadicrotism",
+    okunus: "Pulsus Anadikrotizm",
+    meaning: "Yavaş yükselen ve el altında uzun süre hissedilen nabız"
+  },
+  {
+    id: "med_2210",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Semptom Terimleri",
+    term: "Pulsus Corrigan",
+    okunus: "Pulsus Korrigan",
+    meaning: "Ele birdenbire vuran ve kaybolan nabız"
+  },
+  {
+    id: "med_2211",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Semptom Terimleri",
+    term: "Pulsus Filiform",
+    okunus: "Pulsus Filiform",
+    meaning: "Zayıf ve küçük nabız"
+  },
+  {
+    id: "med_2212",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Semptom Terimleri",
+    term: "Pulsus Paradoxus",
+    okunus: "Pulsus Paradoksus",
+    meaning: "İnspirasyonda zayıflayan hatta hissedilmeyen nabız"
+  },
+  {
+    id: "med_2213",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Semptom Terimleri",
+    term: "Acrocyanosis",
+    okunus: "Akrosiyanoz",
+    meaning: "Ellerde ve daha seyrek olarak ayaklarda görünen, derideki küçük damarların spazmı nedeniyle oluşan inatçı, ağrısız ve sistematik siyanoz"
+  },
+  {
+    id: "med_2214",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Semptom Terimleri",
+    term: "Pulsus Bisferiens",
+    okunus: "Pulsus Bisferiyens",
+    meaning: "Nabız palpasyonu sırasında arter pulsasyonunun parmaklara çift vuruş halinde gelmesi (örneğin aort darlığı)"
+  },
+  {
+    id: "med_2215",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Semptom Terimleri",
+    term: "Pulsus Alternans",
+    okunus: "Pulsus Alternans",
+    meaning: "Bir kuvvetli bir zayıf arter nabzının birbirini izlemesi (örneğin miyokard hastalığı)"
+  },
+  {
+    id: "med_2216",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Semptom Terimleri",
+    term: "Claudicatio Intermittens",
+    okunus: "Klaudikasyo İntermittens",
+    meaning: "Dolaşım bozukluğuna bağlı olarak yürüme sırasında bacaklarda ortaya çıkan şiddetli kas ağrısı"
+  },
+  {
+    id: "med_2217",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Semptom Terimleri",
+    term: "Cyanosis",
+    okunus: "Siyanoz",
+    meaning: "Kan oksijenlenmesinin yetersiz olmasına bağlı oluşan morarma"
+  },
+  {
+    id: "med_2218",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Semptom Terimleri",
+    term: "Murmur",
+    okunus: "Mörmır / Üfürüm",
+    meaning: "Oskültasyon sırasında kalpte duyulan ses"
+  },
+  {
+    id: "med_2219",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Cardiomyopathy",
+    okunus: "Kardiyomiyopati",
+    meaning: "Kalp kasının iltihabi olmayan patolojik lezyonları"
+  },
+  {
+    id: "med_2220",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Cardiospasm",
+    okunus: "Kardiyospazm",
+    meaning: "Kalp bölgesinin spazmı ve besinlerin mideye geçişinde zorluk"
+  },
+  {
+    id: "med_2221",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Hypertension",
+    okunus: "Hipertansiyon",
+    meaning: "Arteriyel kan basıncının yükselmesi"
+  },
+  {
+    id: "med_2222",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Essential Hypertension",
+    okunus: "Esansiyel Hipertansiyon",
+    meaning: "Tek bir nedene bağlanamayan hipertansiyon"
+  },
+  {
+    id: "med_2223",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Primer Hypertension",
+    okunus: "Primer Hipertansiyon",
+    meaning: "Yıllar boyunca kademeli olarak gelişen tansiyon"
+  },
+  {
+    id: "med_2224",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Seconder Hypertension",
+    okunus: "Sekonder Hipertansiyon",
+    meaning: "Aniden ortaya çıkma eğiliminde olan tansiyon"
+  },
+  {
+    id: "med_2225",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Orthostatic Hypotension",
+    okunus: "Ortostatik Hipotansiyon",
+    meaning: "Kişi dik duruma geçerken kan basıncının aşırı miktarda düşmesi"
+  },
+  {
+    id: "med_2226",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Neurogenic Hypotension",
+    okunus: "Nörojenik Hipotansiyon",
+    meaning: "Korkmak, uzun süre ayakta kalmak ya da üzüntü gibi durumlarda açığa çıkan tansiyon düşüklüğü"
+  },
+  {
+    id: "med_2227",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Shock",
+    okunus: "Şok",
+    meaning: "Dakikadaki kalp atım sayısının yetersiz olması ya da periferik kan akımının kötü dağılması nedeniyle dokulara giden kan akımının canlılığı sürdürecek yeterlilikte olmaması durumu"
+  },
+  {
+    id: "med_2228",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Cardiogenic shock",
+    okunus: "Kardiyojenik şok",
+    meaning: "Kalbin pompalama fonksiyonunun bozulmasına bağlı gelişen şok"
+  },
+  {
+    id: "med_2229",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Hypovolemic Shock",
+    okunus: "Hipovolemik Şok",
+    meaning: "Damar içi sıvı hacminin az olması nedeniyle gelişen şok"
+  },
+  {
+    id: "med_2230",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Septic Shock",
+    okunus: "Septik Şok",
+    meaning: "Bir enfeksiyon ajanının yol açtığı şok"
+  },
+  {
+    id: "med_2231",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Atrial fibrillation",
+    okunus: "Atriyal fibrilasyon",
+    meaning: "Atrium kasının titreşim şeklinde sürekli ve düzensiz kasılması"
+  },
+  {
+    id: "med_2232",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Ventricular Fibrillation (VF)",
+    okunus: "Ventriküler Fibrilasyon",
+    meaning: "Ventrikül kasının titreşim şeklinde sürekli ve düzensiz kasılması"
+  },
+  {
+    id: "med_2233",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Cardiopaludism",
+    okunus: "Kardiyopaludizm",
+    meaning: "Sıtma hastalığı sırasında ortaya çıkan kalp bozukluğu"
+  },
+  {
+    id: "med_2234",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Cardiac Arrest",
+    okunus: "Kardiyak Arrest",
+    meaning: "Kalp durması"
+  },
+  {
+    id: "med_2235",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Asystole",
+    okunus: "Asistol",
+    meaning: "Kan akışı olmaması, miyokardın kasılmaması ve kardiyak etkinliğin olmaması durumu"
+  },
+  {
+    id: "med_2236",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Cardiac Arrhythmia",
+    okunus: "Kardiyak Aritmi",
+    meaning: "Kalp atımlarının düzensiz olması"
+  },
+  {
+    id: "med_2237",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Aneurysma",
+    okunus: "Anevrizma",
+    meaning: "Damarın belirli bir bölgesinin genişlemesinden oluşan baloncuk, şişlik"
+  },
+  {
+    id: "med_2238",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Acardiac",
+    okunus: "Akardiyak",
+    meaning: "Teratojenik olarak kalbin doğuştan olmayışı"
+  },
+  {
+    id: "med_2239",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Atrial septal defect",
+    okunus: "Atriyal septal defekt",
+    meaning: "Sağ ve sol kulakçıklar arasındaki anormal geçit"
+  },
+  {
+    id: "med_2240",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Tricuspid Stenosis",
+    okunus: "Triküspit Stenoz",
+    meaning: "Triküspit kapakta darlık olması"
+  },
+  {
+    id: "med_2241",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Cardiectosis",
+    okunus: "Kardiyektozis",
+    meaning: "Kalbin kısmi ya da tam genişlemesi"
+  },
+  {
+    id: "med_2242",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Cardiopathy",
+    okunus: "Kardiyopati",
+    meaning: "Kalp hastalığı ya da bozukluğu"
+  },
+  {
+    id: "med_2243",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Ischemic cardiopathy",
+    okunus: "İskemik kardiyopati",
+    meaning: "Miyokard iskemisi sonucu gelişen kalp hastalığı"
+  },
+  {
+    id: "med_2244",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Carcinoid cardiopathy",
+    okunus: "Karsinoid kardiyopati",
+    meaning: "Karsinoid bir gelişme sırasında sağ kalp boşluğunda lif birikmesi ve ventrikül duvarı kalınlaşması"
+  },
+  {
+    id: "med_2245",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Cardioptosia",
+    okunus: "Kardiyoptozis",
+    meaning: "Kalbin sarkması, aşağı doğru kayması"
+  },
+  {
+    id: "med_2246",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Cardiomegaly",
+    okunus: "Kardiyomegali",
+    meaning: "Kalp büyümesi; kalp boşluklarının hacminin artmış olması"
+  },
+  {
+    id: "med_2247",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Carditis",
+    okunus: "Kardit",
+    meaning: "Kalbin iltihaplanması"
+  },
+  {
+    id: "med_2248",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Pericarditis",
+    okunus: "Perikardit",
+    meaning: "Kalbin dış zarının iltihaplanması"
+  },
+  {
+    id: "med_2249",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Myocarditis",
+    okunus: "Miyokardit",
+    meaning: "Kalp kasının iltihaplanması"
+  },
+  {
+    id: "med_2250",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Endocarditis",
+    okunus: "Endokardit",
+    meaning: "Endokardın iltihabı"
+  },
+  {
+    id: "med_2251",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Myocardosis",
+    okunus: "Miyokardozis",
+    meaning: "Kalp büyümesi"
+  },
+  {
+    id: "med_2252",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "PAT (Paroksismal Atriyal Taşikardi)",
+    okunus: "Pat / Paroksismal Atriyal Taşikardi",
+    meaning: "Kalp atım sayısının birdenbire 100-200'e çıktığı aritmi şekli"
+  },
+  {
+    id: "med_2253",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Cor Triatriatum",
+    okunus: "Kor Triatriyatum",
+    meaning: "Kalpte üç kulakçığın bulunması"
+  },
+  {
+    id: "med_2254",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Cor Triloculare",
+    okunus: "Kor Trilokülare",
+    meaning: "Kalpte kulakçıklar arası veya karıncıklar arası bölmenin bulunmaması sonucu sadece üç gözün bulunması"
+  },
+  {
+    id: "med_2255",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Phlebitis",
+    okunus: "Flebit",
+    meaning: "Ven iltihabı"
+  },
+  {
+    id: "med_2256",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Varix",
+    okunus: "Variks",
+    meaning: "Özellikle alt ekstremitelerde görülen, ven kapaklarının bozulması nedeniyle venlerin uzayıp genişleyerek kıvrım kıvrım olması durumu"
+  },
+  {
+    id: "med_2257",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Buerger hastalığı",
+    okunus: "Bürger hastalığı",
+    meaning: "Damar lümeninin daralması ile karakterize ve genellikle gangren ile sonlanan damar hastalığı"
+  },
+  {
+    id: "med_2258",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Cardiohepatomegaly",
+    okunus: "Kardiyohepatomegali",
+    meaning: "Kalp yetmezliği ve kalp hipertrofisi eşliğinde karaciğer büyümesi"
+  },
+  {
+    id: "med_2259",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Cardioneurosis",
+    okunus: "Kardiyonörozis",
+    meaning: "Sinirsel bir bozukluğa bağlı olarak kalbin düzensiz çalışması"
+  },
+  {
+    id: "med_2260",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Cardiopalmus",
+    okunus: "Kardiyopalmus",
+    meaning: "Kalp çarpıntısı"
+  },
+  {
+    id: "med_2261",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Embolism",
+    okunus: "Embolizm",
+    meaning: "Dolaşımla sürüklenen pıhtı veya diğer bir yabancı madde ile damarın tıkanması"
+  },
+  {
+    id: "med_2262",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Tricuspid Atresia",
+    okunus: "Triküspit Atrezi",
+    meaning: "Sağ atrium ve sağ ventrikül arasında triküspit kapağın olmaması durumu"
+  },
+  {
+    id: "med_2263",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Cardialgia",
+    okunus: "Kardiyalji",
+    meaning: "Kalp ağrısı"
+  },
+  {
+    id: "med_2264",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Cardiodynia",
+    okunus: "Kardiyodini",
+    meaning: "Kalp bölgesinde ağrı"
+  },
+  {
+    id: "med_2265",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Cardiorrhexis",
+    okunus: "Kardiyoreksis",
+    meaning: "Kalp duvarının yırtılması"
+  },
+  {
+    id: "med_2266",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Cardioplegia",
+    okunus: "Kardiyopleji",
+    meaning: "Kalp felci"
+  },
+  {
+    id: "med_2267",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Tanı Terimleri",
+    term: "Thrombosis",
+    okunus: "Tromboz",
+    meaning: "Damar içinde pıhtı oluşması"
+  },
+  {
+    id: "med_2268",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Cerrahi Terimler",
+    term: "By Pass",
+    okunus: "Baypas",
+    meaning: "Tıkalı olan arteri köprüleme ameliyatı"
+  },
+  {
+    id: "med_2269",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Cerrahi Terimler",
+    term: "Pericardiectomy",
+    okunus: "Perikardiyektomi",
+    meaning: "Perikardın çıkarılması"
+  },
+  {
+    id: "med_2270",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Cerrahi Terimler",
+    term: "Cardiac Transplantation",
+    okunus: "Kardiyak Transplantasyon",
+    meaning: "Kalp nakli"
+  },
+  {
+    id: "med_2271",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Cerrahi Terimler",
+    term: "Coronary Bypass Operation",
+    okunus: "Koroner Baypas Operasyonu",
+    meaning: "Tıkalı olan koroner arteri köprüleme ameliyatı"
+  },
+  {
+    id: "med_2272",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Cerrahi Terimler",
+    term: "Anastomosis",
+    okunus: "Anastomoz",
+    meaning: "Damarları ağız ağıza birleştirerek iki damar arasında geçiş oluşturmak"
+  },
+  {
+    id: "med_2273",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Cerrahi Terimler",
+    term: "Angioplasty",
+    okunus: "Anjiyoplasti",
+    meaning: "Daralmış kan damarını ameliyatla düzeltme"
+  },
+  {
+    id: "med_2274",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Cerrahi Terimler",
+    term: "Angiography",
+    okunus: "Anjiyografi",
+    meaning: "Kan damarlarının radyoopak madde verilerek röntgen filminin çekilmesi"
+  },
+  {
+    id: "med_2275",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Cerrahi Terimler",
+    term: "Angiocardiography",
+    okunus: "Anjiyokardiyografi",
+    meaning: "Kalp ve büyük damarların radyoopak madde verilerek röntgen filminin çekilmesi"
+  },
+  {
+    id: "med_2276",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Cerrahi Terimler",
+    term: "Cardiotomy",
+    okunus: "Kardiyotomi",
+    meaning: "Kalp duvarına kesi yaparak kalbi açma"
+  },
+  {
+    id: "med_2277",
+    type: "terim",
+    category: "Kardiyovasküler Sistem",
+    subCategory: "Cerrahi Terimler",
+    term: "Cardioversion",
+    okunus: "Kardiyoversiyon",
+    meaning: "Kalp ritmini normale döndürmek için elektrik şoku uygulaması"
   }
 ];
