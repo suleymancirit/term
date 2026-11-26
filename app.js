@@ -195,6 +195,7 @@
   }
 
   function switchTab(tabId) {
+    if (tabId === 'lessons') return;
     if (activeTab === tabId) return;
 
     // Autoplay durdur
@@ -231,6 +232,7 @@
     if (scope === 'terim') return allTerms.filter(t => t.type === 'terim');
     if (scope === 'onek') return allTerms.filter(t => t.type === 'onek');
     if (scope === 'sonek') return allTerms.filter(t => t.type === 'sonek');
+    if (scope === 'kisaltma') return allTerms.filter(t => t.type === 'kisaltma');
     if (scope === 'favorites') {
       const favIds = getUserFavorites();
       return allTerms.filter(t => favIds.includes(t.id));
@@ -243,6 +245,7 @@
     const countTerim = allTerms.filter(t => t.type === 'terim').length;
     const countOnek = allTerms.filter(t => t.type === 'onek').length;
     const countSonek = allTerms.filter(t => t.type === 'sonek').length;
+    const countKisaltma = allTerms.filter(t => t.type === 'kisaltma').length;
     const countFav = getUserFavorites().length;
 
     const elBadgeTotal = document.getElementById('badge-total-terms');
@@ -260,8 +263,22 @@
     const elSonek = document.getElementById('count-sonek');
     if (elSonek) elSonek.textContent = countSonek;
 
+    const elKisaltma = document.getElementById('count-kisaltma');
+    if (elKisaltma) elKisaltma.textContent = countKisaltma;
+
     const elFav = document.getElementById('count-favorites');
     if (elFav) elFav.textContent = countFav;
+
+    const elQuizAll = document.getElementById('quiz-scope-all');
+    if (elQuizAll) elQuizAll.textContent = `Tüm Konular (${countAll} Terim ve Ek)`;
+    const elQuizTerim = document.getElementById('quiz-scope-terim');
+    if (elQuizTerim) elQuizTerim.textContent = `Yalnızca Tıbbi Terimler (${countTerim} Terim)`;
+    const elQuizOnek = document.getElementById('quiz-scope-onek');
+    if (elQuizOnek) elQuizOnek.textContent = `Yalnızca Ön Ekler (${countOnek} Ön Ek)`;
+    const elQuizSonek = document.getElementById('quiz-scope-sonek');
+    if (elQuizSonek) elQuizSonek.textContent = `Yalnızca Son Ekler (${countSonek} Son Ek)`;
+    const elQuizKisaltma = document.getElementById('quiz-scope-kisaltma');
+    if (elQuizKisaltma) elQuizKisaltma.textContent = `Yalnızca Kısaltmalar (${countKisaltma} Kısaltma)`;
 
     const elUserFavLabel = document.getElementById('user-fav-label');
     if (elUserFavLabel) elUserFavLabel.textContent = activeUser;
@@ -919,6 +936,7 @@
     const btnGrid = document.getElementById('btn-mode-grid');
     const btnRestart = document.getElementById('btn-restart-match');
     const targetSelect = document.getElementById('match-target-select');
+    const typeSelect = document.getElementById('match-type-select');
 
     if (btnDuo) {
       btnDuo.addEventListener('click', () => {
@@ -946,6 +964,12 @@
 
     if (targetSelect) {
       targetSelect.addEventListener('change', () => {
+        initMatchGame();
+      });
+    }
+
+    if (typeSelect) {
+      typeSelect.addEventListener('change', () => {
         initMatchGame();
       });
     }
@@ -1042,7 +1066,19 @@
       showToast(`🎯 Hatalı ${matchTotalTarget} terim için telafi modu başladı!`, 'info');
     } else {
       isMatchRetryMode = false;
-      const basePool = getFilteredTerms('all').filter(t => t.term && t.meaning && t.term.length <= 30 && t.meaning.length <= 50);
+      const selectedType = document.getElementById('match-type-select')?.value || 'all';
+      const basePool = getFilteredTerms(selectedType).filter(t => t.term && t.meaning && t.term.length <= 35 && t.meaning.length <= 65);
+      if (basePool.length < 2) {
+        if (matchTimerInterval) clearInterval(matchTimerInterval);
+        const colLeft = document.getElementById('duo-col-left');
+        const colRight = document.getElementById('duo-col-right');
+        const gridViewEl = document.getElementById('match-grid-view');
+        if (colLeft) colLeft.innerHTML = '';
+        if (colRight) colRight.innerHTML = '';
+        if (gridViewEl) gridViewEl.innerHTML = '';
+        showToast('Seçilen türde eşleştirme için en az 2 terim bulunmalıdır!', 'info');
+        return;
+      }
       const shuffled = [...basePool];
       shuffleArray(shuffled);
 

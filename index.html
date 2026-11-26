@@ -48,7 +48,7 @@
           <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
         </svg>
         <span>Bilgi Kartları</span>
-        <span class="nav-tab-badge" id="badge-total-terms">1093</span>
+        <span class="nav-tab-badge" id="badge-total-terms">1272</span>
       </button>
 
       <button class="nav-tab-btn" data-tab="quiz" id="tab-quiz">
@@ -85,7 +85,7 @@
         <span>Sözlük & Atlas</span>
       </button>
 
-      <button class="nav-tab-btn" data-tab="lessons" id="tab-lessons">
+      <button class="nav-tab-btn" data-tab="lessons" id="tab-lessons" hidden aria-hidden="true" disabled style="display: none;">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
         </svg>
@@ -105,19 +105,23 @@
         <div class="filters-scroll">
           <button class="filter-chip active" data-filter="all">
             <span>Tüm Terimler</span>
-            <span class="filter-count" id="count-all">1093</span>
+            <span class="filter-count" id="count-all">1272</span>
           </button>
           <button class="filter-chip" data-filter="terim">
             <span>Tıbbi Terimler</span>
-            <span class="filter-count" id="count-terim">853</span>
+            <span class="filter-count" id="count-terim">1088</span>
           </button>
           <button class="filter-chip" data-filter="onek">
             <span>Ön Ekler</span>
-            <span class="filter-count" id="count-onek">72</span>
+            <span class="filter-count" id="count-onek">71</span>
           </button>
           <button class="filter-chip" data-filter="sonek">
             <span>Son Ekler</span>
-            <span class="filter-count" id="count-sonek">66</span>
+            <span class="filter-count" id="count-sonek">58</span>
+          </button>
+          <button class="filter-chip" data-filter="kisaltma">
+            <span>Kısaltmalar</span>
+            <span class="filter-count" id="count-kisaltma">55</span>
           </button>
           <button class="filter-chip filter-chip-fav" data-filter="favorites">
             <span>⭐ Yıldızlılarım</span>
@@ -268,10 +272,11 @@
           <div class="setup-field">
             <label for="quiz-scope">Sınav Kapsamı:</label>
             <select class="form-select" id="quiz-scope">
-              <option value="all">Tüm Konular (1093 Terim ve Ek)</option>
-              <option value="terim">Yalnızca Tıbbi Terimler (853 Terim)</option>
-              <option value="onek">Yalnızca Ön Ekler (72 Ön Ek)</option>
-              <option value="sonek">Yalnızca Son Ekler (66 Son Ek)</option>
+              <option value="all" id="quiz-scope-all">Tüm Konular (1272 Terim ve Ek)</option>
+              <option value="terim" id="quiz-scope-terim">Yalnızca Tıbbi Terimler (1088 Terim)</option>
+              <option value="onek" id="quiz-scope-onek">Yalnızca Ön Ekler (71 Ön Ek)</option>
+              <option value="sonek" id="quiz-scope-sonek">Yalnızca Son Ekler (58 Son Ek)</option>
+              <option value="kisaltma" id="quiz-scope-kisaltma">Yalnızca Kısaltmalar (55 Kısaltma)</option>
               <option value="favorites">⭐ Yıldızlı Terimlerim</option>
             </select>
           </div>
@@ -424,6 +429,17 @@
         <div class="mstat-item">
           <span class="mstat-label">Seri (Kombo)</span>
           <span class="mstat-val" id="match-combo">0x</span>
+        </div>
+        <div class="mstat-item">
+          <span class="mstat-label">Tür</span>
+          <select id="match-type-select" class="match-target-dropdown" title="Terim Türü Filtresi">
+            <option value="all" selected>Tümü</option>
+            <option value="terim">Tıbbi Terim</option>
+            <option value="onek">Ön Ek</option>
+            <option value="sonek">Son Ek</option>
+            <option value="kisaltma">Kısaltma</option>
+            <option value="favorites">⭐ Yıldızlılar</option>
+          </select>
         </div>
         <div class="mstat-item">
           <span class="mstat-label">Hedef</span>
@@ -583,7 +599,7 @@
             <line x1="21" y1="21" x2="16.65" y2="16.65" />
           </svg>
           <input type="text" class="dict-search-input" id="dict-search-input"
-            placeholder="1093 terim, ek veya Türkçe anlam ara... (Örn: kardio, -itis, iltihap)">
+            placeholder="1272 terim, ek, kısaltma veya Türkçe anlam ara... (Örn: kardio, -itis, EKG)">
           <button class="btn-clear-search" id="btn-dict-clear" style="display:none;">✕</button>
         </div>
 
@@ -593,6 +609,7 @@
             <option value="terim">Tıbbi Terimler</option>
             <option value="onek">Ön Ekler</option>
             <option value="sonek">Son Ekler</option>
+            <option value="kisaltma">Kısaltmalar</option>
             <option value="favorites">⭐ Yıldızlılarım</option>
           </select>
         </div>
@@ -604,17 +621,17 @@
       </div>
 
       <div class="dict-results-info">
-        <span id="dict-result-count">1093 terim listeleniyor</span>
+        <span id="dict-result-count">1272 terim listeleniyor</span>
       </div>
 
       <!-- Sözlük Kartları Izgarası -->
       <div class="dict-cards-grid" id="dict-cards-grid">
-        <!-- 1093 Terim Kartı Dinamik Render Edilecek -->
+        <!-- 1272 Terim Kartı Dinamik Render Edilecek -->
       </div>
     </section>
 
     <!-- ==================== TAB 6: DERSLER & TESTLER ==================== -->
-    <section class="tab-content" id="tab-content-lessons">
+    <section class="tab-content" id="tab-content-lessons" hidden aria-hidden="true" style="display: none;">
       <!-- Üst Navigasyon Geçişi: Modlar / Tüm Soru Listesi -->
       <div class="lessons-subnav-bar">
         <button class="btn-subnav-tab active" id="btn-subnav-hub" data-target="hub">
